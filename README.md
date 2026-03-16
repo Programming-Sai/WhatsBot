@@ -70,7 +70,7 @@ GROQ_API_KEY=your_groq_api_key
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/WhatsBot.git
+git clone https://github.com/Programming-Sai/WhatsBot.git
 cd WhatsBot
 
 # 2. Set up environment variables
